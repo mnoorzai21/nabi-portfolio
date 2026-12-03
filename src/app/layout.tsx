@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Analytics } from "@vercel/analytics/next";
 
 // Fonts are self-hosted by Next.js at build time, so no requests go to Google.
 const geistSans = Geist({
@@ -53,6 +54,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Header />
         {children}
         <Footer />
+        {/* Counts page views on Vercel (no cookies). */}
+        <Analytics />
       </body>
     </html>
   );
