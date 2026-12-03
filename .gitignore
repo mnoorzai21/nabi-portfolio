@@ -45,3 +45,6 @@ next-env.d.ts
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Written by Next.js (next dev/build) for AI coding assistants
+AGENTS.md
