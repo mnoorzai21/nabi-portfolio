@@ -28,18 +28,19 @@ export default function About() {
                     problems, and turning ideas into fast, practical, user-friendly products.
                 </p>
                 <p>
-                    I’m also an active day trader, and that shapes what I build. I’m developing a
-                    full-stack stock scanner that filters for momentum stocks using relative
-                    volume, float, and fresh news catalysts, along with a trading journal for
-                    tracking performance and discipline. Working in a domain I know well has
-                    taught me to design software around how people actually use it.
+                    I’m also an active day trader, and that shapes what I build. My stock scanner
+                    runs live: it follows a real-time news stream, checks thousands of stocks every
+                    minute for relative volume, float, and fresh catalysts, and sends alerts to my
+                    phone within seconds. I also built a trading journal for tracking performance
+                    and discipline. Working in a domain I know well has taught me to design software
+                    around how people actually use it.
                 </p>
                 <p>
                     Right now I’m focused on full-stack development with React, Next.js,
-                    TypeScript, and Node.js, and I’m expanding into PostgreSQL and AWS. I’m
-                    looking for a role where I can keep growing as an engineer, contribute to
-                    meaningful products, and write clean, maintainable code with a team that
-                    values learning.
+                    TypeScript, and Node.js, with PostgreSQL in production (TradeLens), and I’m
+                    expanding into AWS. I’m looking for a role where I can keep growing as an
+                    engineer, contribute to meaningful products, and write clean, maintainable code
+                    with a team that values learning.
                 </p>
             </div>
 

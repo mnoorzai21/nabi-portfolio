@@ -23,8 +23,8 @@ export const projects: Project[] = [
   {
     title: "Stock Market Scanner",
     description:
-      "Real-time momentum scanner that screens about 10,000 U.S. stocks every minute by price, percent gain, relative volume, float, and fresh news, with sound and desktop alerts.",
-    tech: ["React", "Node.js", "Express", "Alpaca API"],
+      "Real-time momentum scanner for U.S. stocks. A live news stream and an always-on scan of about 10,000 stocks check price, gain, relative volume, float, and fresh news, then send Telegram alerts within seconds, including early-mover alerts scored on all five criteria. Multiple data sources with fallback and 76 automated tests.",
+    tech: ["Node.js", "Express", "React", "WebSockets", "Alpaca API", "Telegram API"],
     image: "/projects/stock-scanner.jpg",
     imageAlt: "Stock Market Scanner showing live momentum results filtered by price, gain, relative volume, float, and news",
     repoUrl: "https://github.com/mnoorzai21/stock-scanner",
