@@ -11,14 +11,14 @@ export type Project = {
 
 export const projects: Project[] = [
     {
-    title: "Day Trading Dashboard",
+    title: "Stock Market Scanner",
     description:
-      "Real-time dashboard for small-cap momentum trading. Scans about 5,800 U.S. stocks every 30 seconds for the 5 Pillars setup, streams live quotes, charts, Level 2 and Time & Sales from the Schwab Trader API, tags breaking news by catalyst, and alerts on new setups. The live demo runs on simulated data, no keys needed.",
-    tech: ["Python", "FastAPI", "React", "TypeScript", "WebSockets", "Schwab API"],
-    image: "/projects/day-trading-dashboard.jpg",
-    imageAlt: "Day Trading Dashboard in demo mode showing a watchlist, a chart with key levels, the 5 Pillars scanner, Level 2, Time & Sales and news",
-    repoUrl: "https://github.com/mnoorzai21/day-trading-dashboard",
-    liveUrl: "https://day-trading-dashboard-three.vercel.app/",
+      "Real-time momentum scanner for U.S. stocks. A live news stream and an always-on scan of about 10,000 stocks check price, gain, relative volume, float, and fresh news, then send Telegram alerts within seconds, including early-mover alerts scored on all five criteria. Multiple data sources with fallback and 76 automated tests.",
+    tech: ["Node.js", "Express", "React", "WebSockets", "Alpaca API", "Telegram API"],
+    image: "/projects/stock-scanner.jpg",
+    imageAlt: "Stock Market Scanner showing live momentum results filtered by price, gain, relative volume, float, and news",
+    repoUrl: "https://github.com/mnoorzai21/stock-scanner",
+    liveUrl: "https://mnoorzai21.github.io/stock-scanner/",
   },
   {
     title: "TradeLens",
@@ -30,15 +30,15 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/mnoorzai21/tradelens",
     liveUrl: "https://tradelens-mnoorzai.vercel.app",
   },
-  {
-    title: "Stock Market Scanner",
+    {
+    title: "Day Trading Dashboard",
     description:
-      "Real-time momentum scanner for U.S. stocks. A live news stream and an always-on scan of about 10,000 stocks check price, gain, relative volume, float, and fresh news, then send Telegram alerts within seconds, including early-mover alerts scored on all five criteria. Multiple data sources with fallback and 76 automated tests.",
-    tech: ["Node.js", "Express", "React", "WebSockets", "Alpaca API", "Telegram API"],
-    image: "/projects/stock-scanner.jpg",
-    imageAlt: "Stock Market Scanner showing live momentum results filtered by price, gain, relative volume, float, and news",
-    repoUrl: "https://github.com/mnoorzai21/stock-scanner",
-    liveUrl: "https://mnoorzai21.github.io/stock-scanner/",
+      "Real-time dashboard for small-cap momentum trading. Scans about 5,800 U.S. stocks every 30 seconds for the 5 Pillars setup, streams live quotes, charts, Level 2 and Time & Sales from the Schwab Trader API, tags breaking news by catalyst, and alerts on new setups. The live demo runs on simulated data, no keys needed.",
+    tech: ["Python", "FastAPI", "React", "TypeScript", "WebSockets", "Schwab API"],
+    image: "/projects/day-trading-dashboard.jpg",
+    imageAlt: "Day Trading Dashboard in demo mode showing a watchlist, a chart with key levels, the 5 Pillars scanner, Level 2, Time & Sales and news",
+    repoUrl: "https://github.com/mnoorzai21/day-trading-dashboard",
+    liveUrl: "https://day-trading-dashboard-three.vercel.app/",
   },
   {
     title: "Book Search",
