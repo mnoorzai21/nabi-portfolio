@@ -1,17 +1,42 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { NavLink } from "@/data/navigation";
 
 type MobileMenuProps = {
-    links: NavLink[];
+  links: NavLink[];
 };
 
 export default function MobileMenu({ links }: MobileMenuProps) {
-    const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
 
-    return (
-        <div className="sm:hidden">
+  // While the menu is open, a tap outside it or the Escape key closes it.
+  useEffect(() => {
+    if (!isOpen) return;
+
+    function handlePointerDown(event: PointerEvent) {
+      if (!menuRef.current?.contains(event.target as Node)) {
+        setIsOpen(false);
+      }
+    }
+
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setIsOpen(false);
+    }
+
+    document.addEventListener("pointerdown", handlePointerDown);
+    document.addEventListener("keydown", handleKeyDown);
+
+    // Remove the listeners when the menu closes, so they never pile up.
+    return () => {
+      document.removeEventListener("pointerdown", handlePointerDown);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [isOpen]);
+
+  return (
+    <div ref={menuRef} className="sm:hidden">
       <button
         type="button"
         onClick={() => setIsOpen((open) => !open)}
@@ -44,5 +69,5 @@ export default function MobileMenu({ links }: MobileMenuProps) {
         </ul>
       )}
     </div>
-    );
+  );
 }
