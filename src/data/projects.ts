@@ -11,6 +11,16 @@ export type Project = {
 
 export const projects: Project[] = [
     {
+    title: "Day Trading Dashboard",
+    description:
+      "Real-time dashboard for small-cap momentum trading. Scans about 5,800 U.S. stocks every 30 seconds for the 5 Pillars setup, streams live quotes, charts, Level 2 and Time & Sales from the Schwab Trader API, tags breaking news by catalyst, and alerts on new setups. The live demo runs on simulated data, no keys needed.",
+    tech: ["Python", "FastAPI", "React", "TypeScript", "WebSockets", "Schwab API"],
+    image: "/projects/day-trading-dashboard.jpg",
+    imageAlt: "Day Trading Dashboard in demo mode showing a watchlist, a chart with key levels, the 5 Pillars scanner, Level 2, Time & Sales and news",
+    repoUrl: "https://github.com/mnoorzai21/day-trading-dashboard",
+    liveUrl: "https://day-trading-dashboard-three.vercel.app/",
+  },
+  {
     title: "TradeLens",
     description:
       "Full-stack trading journal for day traders. Log trades and see what actually makes money: exact-decimal P/L, win rate, expectancy, R-multiples, and max drawdown, with a read-only demo account to try.",
