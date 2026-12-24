@@ -24,3 +24,14 @@ test("the resume PDF is served", async ({ request }) => {
   expect(response.ok()).toBe(true);
   expect(response.headers()["content-type"]).toContain("application/pdf");
 });
+
+test("uses the custom MN icon instead of the Next.js default", async ({ page, request }) => {
+  await page.goto("/");
+
+  const href = await page.locator('link[rel="icon"][type="image/svg+xml"]').getAttribute("href");
+  expect(href).toContain("/icon.svg");
+
+  const response = await request.get(href!);
+  expect(response.ok()).toBe(true);
+  expect(await response.text()).toContain("#10b981");
+});
